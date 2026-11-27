@@ -1,6 +1,6 @@
 # 📝 Selected Publications 
 
-<p style="margin-bottom: -0.75em;">Check out my <a href="/research/" target="_self">research threads</a> for more details.</p>
+<p style="margin-bottom: -0.75em;">Check out my <a href="/research/" target="_self">research threads</a> for more details. <span style="font-size: 0.85em;">(&#42; equal contribution; &#9993; corresponding author; &#8224; project lead)</span></p>
 
 <!-- <a href="https://scholar.google.com/citations?user=QgMkYFAAAAAJ&hl=en"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.semanticscholar.org%2Fgraph%2Fv1%2Fauthor%2F2112455065%3Ffields%3DcitationCount&query=%24.citationCount&label=citations&logo=googlescholar&labelColor=f6f6f6&color=9cf&style=flat" alt="citations" style="height: 20px; vertical-align: middle; margin-left: 6px; position: relative; top: -2px;"></a> -->
 
@@ -33,6 +33,22 @@
 - PrismaForge: decomposed rubrics shared by data curation & reinforcement learning 🛠️
 - PrismaCoder-2M: a unified corpus for text- & vision-centric code generation 🌈
 - PrismaCoder-9B/35B: open models for generating visual artifacts from text or images 💎
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image zoom-lg'><div><div class="badge">NeurIPS 2026</div><img src='images/paper_thumbnails/os-omni-overview.png' alt="OS-Omni overview" width="1000" height="422" style="width: 100%; height: auto;" loading="lazy" decoding="async"></div></div>
+<div class='paper-box-text' markdown="1">
+
+<span style="color: #C62828; font-weight: 700;">[New!]</span> [OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms](https://arxiv.org/abs/2611.34232) <img src="./images/logos/os-omni.png" alt="OS-Omni logo" width="96" height="96" style="width: 1.6em; height: auto; vertical-align: middle;" decoding="async">
+
+Hui Shen<sup>&#42;</sup>, Yunta Hsieh<sup>&#42;</sup>, Jianing Ma<sup>&#42;</sup>, Zhuoran Yin<sup>&#42;</sup>, Zhuhan Bao<sup>&#42;</sup>, …, **Qiushi Sun<sup title="Corresponding author">&#9993;</sup>**, Mi Zhang, Ping Luo, Wenhu Chen, Ngai Wong
+
+[Paper](https://arxiv.org/abs/2611.34232){:.btn-link .btn-paper} [Project](https://os-copilot.github.io/OS-Omni-Home/){:.btn-link .btn-project} [Code](https://github.com/OS-Copilot/OS-Omni){:.btn-link .btn-code}
+
+- First CUA benchmark covering all major desktop, mobile & web platforms 🌐
+- Mock apps for reproducible evaluation of everyday workflows 🛠️
+- Revealing CUA progress through a continually updated live benchmark 🔍
 </div>
 </div>
 
@@ -190,4 +206,4 @@
 <!-- - ``ACL 2023`` [When Gradient Descent Meets Derivative-Free Optimization: A Match Made in Black-Box Scenario](https://arxiv.org/abs/2305.10013), Chengcheng Han, Liqing Cui, Renyu Zhu, Jianing Wang, Nuo Chen, **Qiushi Sun**, Xiang Li and Ming Gao. -->
 <!-- - ``EMNLP 2022`` [CAT-probing: A Metric-based Approach to Interpret How Pre-trained Models for Programming Language Attend Code Structure](https://arxiv.org/abs/2210.04633), Nuo Chen<sup>&#42;</sup>, **Qiushi Sun**<sup>&#42;</sup>, Renyu Zhu<sup>&#42;</sup>, Xiang Li, Xuesong Lu and Ming Gao. [Slides](./files/EMNLP22_Presentation.pdf) \| [Video](https://doi.org/10.48448/76ht-3y46) \| [![](https://img.shields.io/github/stars/QiushiSun/CodeAttention?style=social&label=Code+Stars)](https://github.com/QiushiSun/CodeAttention) -->
 
-*Denotes equal contribution, &#9993; denotes corresponding author, more working drafts / preprints under review will be released later ⌛️
+More working drafts / preprints under review will be released later ⌛️
