@@ -358,6 +358,7 @@ author_profile: true
         <div class="t-date">2026.07</div>
         <div class="t-dot"></div>
         <div class="t-name"><a href="https://os-copilot.github.io/OSReward-Home/">OSReward &amp; OS-Shepherd</a></div>
+        <div class="t-venue">ICLR'27</div>
       </div>
       <div class="t-stop">
         <div class="t-topic">General CUA Eval</div>
@@ -371,6 +372,7 @@ author_profile: true
         <div class="t-date">2026.10</div>
         <div class="t-dot"></div>
         <div class="t-name"><a href="https://os-copilot.github.io/OpenMobile2-Home/" title="OpenMobile-2: Building Versatile Mobile Agents with Scalable Environments and App-Native Tools">OpenMobile-2</a></div>
+        <div class="t-venue">ICLR'27</div>
       </div>
     </div>
   </div>
@@ -444,7 +446,7 @@ author_profile: true
 
 <ul class="rp-list">
   <li class="rp-item" data-cat="agents">
-    <div class="rp-thumb"><span class="rp-badge">Preprint</span><img src="/images/paper_thumbnails/osreward.png" alt=""></div>
+    <div class="rp-thumb"><span class="rp-badge">ICLR'27</span><img src="/images/paper_thumbnails/osreward.png" alt=""></div>
     <div class="rp-main">
       <a class="rp-title" href="https://arxiv.org/abs/2607.28609">OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models</a>
       <div class="rp-authors"><strong>Qiushi Sun<sup>†</sup></strong>, Kanzhi Cheng<sup>†</sup>, Yian Wang, Bowen Yang, Hang Yan, Liheng Chen, Fangzhi Xu, Zichen Ding, Nuo Chen, Jialin Cao, Xingdong Gong, Zehao Li, Kaiming Jin, Xinfeng Yuan, Zhoumianze Liu, Jingyang Gong, Zhangyue Yin, Jiahui Gao, Zhiyong Wu, Tianbao Xie, Jianbing Zhang, Ben Kao, Lingpeng Kong</div>

@@ -49,6 +49,7 @@
 </style>
 <div class="scrollable-area">
     <ul>
+        <li class="news-item"><span class="news-date">2026.12</span><span class="news-body">🎉 7 papers were accepted to ICLR 2027! See you in SF 🌁</span></li>
         <li class="news-item"><span class="news-date">2026.10</span><span class="news-body">🎙️ Attending the <em class="entity-mention" style="--entity-color: #B5123B; background: #FBE9EF">Jump Trading</em> APAC AI Research Symposium to share progress on <a href="/files/261016_MCD_Poster_Jump_Trading.pdf">multimodal code intelligence</a>.</span></li>
         <li class="news-item"><span class="news-date">2026.09</span><span class="news-body">🌠 <a href="https://os-copilot.github.io/OS-Omni-Home/">OS-Omni</a> is accepted by NeurIPS 2026! See you in Sydney 🇦🇺!</span></li>
         <li class="news-item"><span class="news-date">2026.07</span><span class="news-body">⚖️🐑 We release <a href="https://arxiv.org/abs/2607.28609">OSReward</a> and <a href="https://huggingface.co/collections/OS-Copilot/osreward-and-os-shepherd">OS-Shepherd</a> to advance computer-use reward models!</span></li>
